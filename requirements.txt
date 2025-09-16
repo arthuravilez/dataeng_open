@@ -1,0 +1,5 @@
+prefect
+prefect-sqlalchemy
+minio
+pandas
+psycopg2-binary

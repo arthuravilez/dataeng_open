@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+*.log
+
+# IDEs/Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# PostgreSQL
+*.sql.bak
+*.dump
+*.dmp
+
+# MinIO
+.minio.sys/
+*.dat
+
+# Prefect
+.prefect/
+prefect.yaml
+
+# Data files
+data/processed/
+data/interim/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.json
+!data/raw/vendas.csv  # Incluir arquivo de exemplo
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs e temporários
+logs/
+*.log
+tmp/
+temp/
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Ambiente local
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Superset
+superset_config.py
+superset.db
+celerybeat-schedule
